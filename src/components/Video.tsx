@@ -116,7 +116,7 @@ export function Video() {
               <ScrubText
                 lead
                 paragraphs={[
-                  "The walkthrough covers the monitor dashboard, the preset library, the apply dialog and pinning.",
+                  "The walkthrough covers the mastering console, split-pane Preset Studio, live curve tuning, drag-and-drop apply, pinning, and automation.",
                 ]}
               />
             </div>

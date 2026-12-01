@@ -58,9 +58,9 @@ export function Hero() {
             </div>
             <img
               src="/app/dashboard.png"
-              width={2560}
-              height={1600}
-              alt="ChromaDeck main window. Three monitor cards sit at the top, with Warm Cinema applied to an LG UltraGear. The preset library runs along the bottom."
+              width={2880}
+              height={1800}
+              alt="ChromaDeck v1.0.1 main window. Three monitor calibration bays sit on the left with Warm Cinema pinned to an LG UltraGear, Dell ready with ACM, and BenQ paused for HDR. The preset library with 8-swatch optical spectrums sits on the right."
               className="gradable block h-auto w-full"
               fetchPriority="high"
             />
@@ -69,9 +69,9 @@ export function Hero() {
           <div ref={front} className="hero-plane hero-dialog">
             <img
               src="/app/apply.png"
-              width={1040}
-              height={904}
-              alt="The apply dialog, open over the main window. Photo Vibrant is about to be applied to the LG UltraGear."
+              width={1120}
+              height={1028}
+              alt="The Apply dialog open over the main window. Photo - Vibrant is ready to apply to LG UltraGear (NVAPI), Dell (ADLX), or BenQ (IGCL) with optional Pin enforcement."
               className="gradable block h-auto w-full"
             />
           </div>

@@ -18,9 +18,9 @@ describe("fetchLatestRelease", () => {
   it("falls back to the verified stable release on network error", async () => {
     globalThis.fetch = () => Promise.reject(new Error("network")) as any;
     const r = await fetchLatestRelease();
-    expect(r.tag).toBe("v0.9.5");
-    expect(r.msi!.browser_download_url).toContain("/releases/download/v0.9.5/");
-    expect(r.msi!.name).toBe("ChromaDeck_0.9.5_x64_en-US.msi");
+    expect(r.tag).toBe("v1.0.1");
+    expect(r.msi!.browser_download_url).toContain("/releases/download/v1.0.1/");
+    expect(r.msi!.name).toBe("ChromaDeck_1.0.1_x64_en-US.msi");
     expect(r.setup && r.portable).toBeTruthy();
     // Releases since v0.9.2 no longer ship a bare chromadeck.exe.
     expect(r.exe).toBeNull();

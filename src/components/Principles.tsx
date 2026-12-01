@@ -12,8 +12,8 @@ const PRINCIPLES = [
     body: "A preset targets one physical display. ChromaDeck lists each monitor by name and serial, offline ones included. Identify shows which entry is which screen.",
   },
   {
-    title: "NVIDIA first, GDI elsewhere",
-    body: "On NVIDIA GPUs ChromaDeck sets colour through NVAPI. Other displays use the Windows GDI gamma ramp.",
+    title: "Native per-GPU paths",
+    body: "ChromaDeck drives NVIDIA (NVAPI), AMD (ADLX), and Intel (IGCL) directly per physical display, with Windows GDI as fallback.",
   },
   {
     title: "Pinned means pinned",
@@ -42,8 +42,8 @@ export function Principles() {
             A short list of rules.
           </h2>
           <p className="t-body mt-5 max-w-[40ch] text-muted">
-            Windows 10 and 11, x64 only. No macOS or Linux build. No HDR or hardware backlight
-            control.
+            Windows 10 and 11, x64 only. No macOS or Linux build. HDR-aware SDR pause and opt-in
+            DDC/CI physical backlight control.
           </p>
         </div>
 

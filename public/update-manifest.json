@@ -1,7 +1,7 @@
 {
-  "version": "0.9.6",
-  "notes": "ChromaDeck v0.9.6 — editor RGB gains, click-to-type numeric slider input, double-click neutral reset, live hardware preview with clean restore, NVCP live capture, detach/clear ICC profiles, and opt-in ICC dissociation on Reset.",
-  "pub_date": "2026-11-25T15:24:45Z",
-  "url": "https://github.com/miiidev/ChromaDeck/releases/download/v0.9.6/ChromaDeck_0.9.6_x64_en-US.msi",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXQwNmFzU0NmZ0ErWWJaSE1Ub1VZRjIrL3Vjb2ZZeVZhYysyZTl1a0dlVC94d2k5OU9QM01PSWVKUnJaMVptR28wdVlCTmhYcU90SVVqVzFVY2E0WldSNVNFRkVWT1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjIwMjgwCWZpbGU6Q2hyb21hRGVja18wLjkuNl94NjRfZW4tVVMubXNpCXZlcnNpb246MC45LjYKTWpLRnc1c0lDZWZkQ1NXUmtWMWJXbHY4Uk91ODJqWlo0Z29rdGNaVGU0eWsyOS9oM1VDVCtKTVk5cG5tMG1pNHZUL3Rsc0gwT0NJc0hOSHk1RlFNQXc9PQo="
+  "version": "1.0.1",
+  "notes": "ChromaDeck v1.0.1 — tactile UX motion, forgiving inputs, anti-slop console polish, AMD ADLX / Intel IGCL / NVAPI per-GPU backends, opt-in DDC/CI backlight, and Win11 HDR/ACM resilience.",
+  "pub_date": "2026-11-30T18:22:58Z",
+  "url": "https://github.com/miiidev/ChromaDeck/releases/download/v1.0.1/ChromaDeck_1.0.1_x64_en-US.msi",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXQwNmFzU0NmZ0ZwRWhwQUNUQ1lyaUtMNVVNK0NnMFpaYTE4TVcrcy9nQVY5c0pjZmtTa096ZTZYemxyRWo5SUsyQnpYeHNDNSswUkIxUWd4L1JwN2xtWjlCa0Q0YWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYyOTYyCWZpbGU6Q2hyb21hRGVja18xLjAuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjEKTE5RVG5jUzZLNU1ZK2RidlE3MGxZS0lWZlhnaUM2Q0xzVkVxRDRBYTlobXhyTjJoYm9MSGc2aXdhUEg4RG5Cd0gxVlpTb1BScDZoS1lMUlhXcGthQVE9PQo="
 }
