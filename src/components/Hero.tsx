@@ -61,7 +61,7 @@ export function Hero() {
               width={2880}
               height={1800}
               alt="ChromaDeck v1.0.1 main window. Three monitor calibration bays sit on the left with Warm Cinema pinned to an LG UltraGear, Dell ready with ACM, and BenQ paused for HDR. The preset library with 8-swatch optical spectrums sits on the right."
-              className="gradable block h-auto w-full"
+              className="block h-auto w-full"
               fetchPriority="high"
             />
           </figure>
@@ -72,7 +72,7 @@ export function Hero() {
               width={1120}
               height={1028}
               alt="The Apply dialog open over the main window. Photo - Vibrant is ready to apply to LG UltraGear (NVAPI), Dell (ADLX), or BenQ (IGCL) with optional Pin enforcement."
-              className="gradable block h-auto w-full"
+              className="block h-auto w-full"
             />
           </div>
         </div>

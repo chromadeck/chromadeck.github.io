@@ -4,13 +4,13 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "ChromaDeck: per-monitor colour presets for Windows",
   description:
-    "ChromaDeck is a free per-monitor display colour manager for Windows. Save colour presets for brightness, contrast, gamma, RGB gains, vibrance and hue, then apply, pin and enforce them per monitor.",
+    "ChromaDeck is a free per-monitor display colour manager for Windows. Save colour presets for brightness, contrast, gamma, RGB gains, saturation, vibrance, hue, ICC profiles, and DDC/CI backlight — then apply, pin, schedule, hotkey, or auto-apply them per monitor.",
   openGraph: {
     type: "website",
     siteName: "ChromaDeck",
     title: "ChromaDeck: per-monitor colour presets for Windows",
     description:
-      "Free per-monitor colour manager for Windows. Save presets and apply, pin, or enforce them per monitor with an NVCP-native engine.",
+      "Free per-monitor colour manager for Windows. Save presets and apply, pin, schedule, or auto-apply them per monitor across NVIDIA, AMD, Intel, and standard displays.",
     url: "https://chromadeck.github.io/",
     images: [
       {
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "ChromaDeck: per-monitor colour presets for Windows",
     description:
-      "Free per-monitor colour manager for Windows. Presets, pinning and enforcement per display.",
+      "Free per-monitor colour manager for Windows. Presets, pinning, schedules, hotkeys, and per-app auto-apply across NVIDIA, AMD, Intel, and standard displays.",
     images: ["https://chromadeck.github.io/app/dashboard.png"],
   },
   robots: "index, follow",

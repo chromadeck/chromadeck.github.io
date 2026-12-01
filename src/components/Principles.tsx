@@ -17,15 +17,15 @@ const PRINCIPLES = [
   },
   {
     title: "Pinned means pinned",
-    body: "Windows and other apps can overwrite the colour ramp. ChromaDeck re-applies a pinned preset about every 10 seconds.",
+    body: "Windows and other apps can overwrite the colour ramp. ChromaDeck re-applies a pinned preset automatically and pauses cleanly while HDR is active.",
   },
   {
     title: "Defaults stay reachable",
-    body: "Reset returns a monitor to its defaults. Probe reads the colour state it has right now.",
+    body: "Reset restores driver curves and session DDC/CI backlight to defaults. Probe reads back the live hardware state right now.",
   },
   {
     title: "Runs from the tray",
-    body: "ChromaDeck can start with Windows. The tray icon has Show, Reapply and Quit.",
+    body: "ChromaDeck can start with Windows and stays out of your way in the system tray, with per-monitor preset menus, global hotkeys, and a scriptable CLI.",
   },
   {
     title: "Free and open source",
