@@ -8,6 +8,7 @@ const GROUPS = [
       { href: "#screens", label: "Screens" },
       { href: "#how-it-works", label: "How it works" },
       { href: "#video", label: "Walkthrough" },
+      { href: "#faq", label: "FAQ" },
       { href: "#download", label: "Download" },
     ],
   },

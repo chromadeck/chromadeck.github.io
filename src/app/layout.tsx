@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { FAQS } from "../lib/faq";
 import { FALLBACK, RELEASES_URL, REPO_URL } from "../lib/releases";
 import "./globals.css";
 
@@ -51,6 +52,18 @@ const JSON_LD = {
         alternateName: "miiidev",
         url: "https://miiidev.github.io/",
       },
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${SITE_URL}/#faq`,
+      mainEntity: FAQS.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
     },
   ],
 };
