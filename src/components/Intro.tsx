@@ -12,7 +12,7 @@ const POINTS = [
   },
   {
     before: "Settings that drift when something else touches the gamma ramp.",
-    after: "Pin a preset to a display and ChromaDeck re-applies it in the background.",
+    after: "Lock a preset to a display and ChromaDeck keeps it enforced in the background.",
   },
 ];
 

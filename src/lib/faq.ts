@@ -11,7 +11,7 @@ export const FAQS: readonly FaqItem[] = [
   {
     question: "How do I set different brightness, gamma, or vibrance per monitor on Windows?",
     answer:
-      "ChromaDeck lists each connected display by model and serial number in its own calibration bay. Build a preset in Preset Studio with brightness, contrast, gamma, RGB gains, saturation, vibrance, or hue, then drag it onto a monitor bay or choose the target display in the Apply dialog. Changes apply to that monitor only.",
+      "ChromaDeck lists each connected display by model and serial number in its own calibration bay. Build a preset in Preset Studio with brightness, contrast, gamma, RGB gains, saturation, vibrance, or hue, then click to apply immediately on single-monitor setups, drag it onto a bay, or choose the target display in the Apply dialog.",
   },
   {
     question: "Which GPUs and Windows versions does ChromaDeck support?",
@@ -21,7 +21,7 @@ export const FAQS: readonly FaqItem[] = [
   {
     question: "How do I stop Windows or games from resetting my monitor colour profile?",
     answer:
-      "Pin a preset to a monitor in ChromaDeck. When a game, driver change, reboot, or standby wake overwrites the display's colour ramp, ChromaDeck detects the change and re-applies your pinned preset automatically.",
+      "Applied presets stay enforced automatically. You can also lock a monitor in ChromaDeck to pause schedules and per-app auto-apply while keeping that preset enforced across games, driver updates, reboots, or standby wakes.",
   },
   {
     question: "Does ChromaDeck work with Windows 11 HDR and Auto Color Management (ACM)?",
@@ -36,6 +36,6 @@ export const FAQS: readonly FaqItem[] = [
   {
     question: "Can presets switch automatically by time of day or active app?",
     answer:
-      "Yes. ChromaDeck supports time-of-day schedules, global hotkeys, per-app auto-apply, and a scriptable CLI. It can also start with Windows and run from the system tray with per-monitor preset menus.",
+      "Yes. ChromaDeck's unified Automation hub brings together time-of-day schedules, global hotkeys, per-app auto-apply, and a scriptable CLI. It can also start with Windows and run from the system tray with per-monitor preset menus.",
   },
 ];

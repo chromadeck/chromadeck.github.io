@@ -11,8 +11,8 @@ const STEPS = [
     body: "Pick a monitor in the Apply dialog, or drop a preset straight onto its bay. Capabilities resolve per GPU backend and the colour changes on that display only.",
   },
   {
-    title: "Pin or automate it",
-    body: "Pin a preset to enforce it across reboots and standby, or automate it with time-of-day schedules, global hotkeys, and per-app auto-apply.",
+    title: "Lock or automate it",
+    body: "Applied presets stay enforced automatically. Lock a monitor to pause automation, or automate switching with time-of-day schedules, global hotkeys, and per-app rules.",
   },
 ];
 

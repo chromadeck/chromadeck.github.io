@@ -27,7 +27,7 @@ const JSON_LD = {
       operatingSystem: "Windows 10, Windows 11",
       softwareVersion: FALLBACK.tag.replace(/^v/, ""),
       description:
-        "Free, open-source per-monitor display colour manager for Windows. Save colour presets and apply, pin, schedule, hotkey, or auto-apply them per display across NVIDIA (NVAPI), AMD (ADLX), Intel (IGCL), and GDI.",
+        "Free, open-source per-monitor display colour manager for Windows. Save colour presets and apply, lock, schedule, hotkey, or auto-apply them per display across NVIDIA (NVAPI), AMD (ADLX), Intel (IGCL), and GDI.",
       downloadUrl: FALLBACK.msi?.browser_download_url ?? RELEASES_URL,
       screenshot: `${SITE_URL}/app/dashboard.png`,
       license: "https://opensource.org/license/mit",
@@ -41,7 +41,7 @@ const JSON_LD = {
         "Per-monitor colour presets (brightness, contrast, gamma, RGB gains, saturation, vibrance, hue)",
         "Native NVIDIA NVAPI, AMD ADLX, Intel IGCL, and Windows GDI backends",
         "ICC profile support and opt-in DDC/CI hardware backlight control",
-        "HDR-aware SDR pause and pin enforcement across reboots and standby",
+        "HDR-aware SDR pause and lock enforcement across reboots and standby",
         "Time-of-day schedules, global hotkeys, per-app auto-apply, and CLI",
       ],
       sameAs: [REPO_URL],
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "ChromaDeck: per-monitor colour presets for Windows",
   description:
-    "Free Windows per-monitor colour manager. Save brightness, contrast, gamma, RGB, ICC & DDC/CI presets — pin, schedule, hotkey, or auto-apply per display.",
+    "Free Windows per-monitor colour manager. Save brightness, contrast, gamma, RGB, ICC & DDC/CI presets — lock, schedule, hotkey, or auto-apply per display.",
   applicationName: "ChromaDeck",
   authors: [{ name: "Ahmad Syahmi", url: "https://miiidev.github.io/" }],
   creator: "Ahmad Syahmi",
@@ -104,7 +104,7 @@ export const metadata: Metadata = {
     siteName: "ChromaDeck",
     title: "ChromaDeck: per-monitor colour presets for Windows",
     description:
-      "Free per-monitor colour manager for Windows. Save presets and apply, pin, schedule, or auto-apply them per monitor across NVIDIA, AMD, Intel, and standard displays.",
+      "Free per-monitor colour manager for Windows. Save presets and apply, lock, schedule, or auto-apply them per monitor across NVIDIA, AMD, Intel, and standard displays.",
     url: `${SITE_URL}/`,
     images: [
       {
@@ -119,7 +119,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "ChromaDeck: per-monitor colour presets for Windows",
     description:
-      "Free per-monitor colour manager for Windows. Presets, pinning, schedules, hotkeys, and per-app auto-apply across NVIDIA, AMD, Intel, and standard displays.",
+      "Free per-monitor colour manager for Windows. Presets, monitor locking, schedules, hotkeys, and per-app auto-apply across NVIDIA, AMD, Intel, and standard displays.",
     images: [
       {
         url: `${SITE_URL}/app/dashboard.png`,

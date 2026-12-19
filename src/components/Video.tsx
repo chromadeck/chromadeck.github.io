@@ -116,7 +116,7 @@ export function Video() {
               <ScrubText
                 lead
                 paragraphs={[
-                  "The walkthrough covers the mastering console, split-pane Preset Studio, live curve tuning, drag-and-drop apply, pinning, and automation.",
+                  "The walkthrough covers the mastering console, two-tab Preset Studio, live curve tuning, drag-and-drop apply, monitor locking, and unified automation.",
                 ]}
               />
             </div>

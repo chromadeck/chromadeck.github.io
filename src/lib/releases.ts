@@ -28,11 +28,11 @@ const dl = (tag: string, name: string, size: number): ReleaseAsset => ({
  * resolve the newest GitHub Release automatically without editing this file.
  */
 export const FALLBACK: Release = {
-  tag: "v1.0.1",
-  url: `${REPO_URL}/releases/tag/v1.0.1`,
-  msi: dl("v1.0.1", "ChromaDeck_1.0.1_x64_en-US.msi", 4280320),
-  setup: dl("v1.0.1", "ChromaDeck_1.0.1_x64-setup.exe", 3264627),
-  portable: dl("v1.0.1", "ChromaDeck_1.0.1_x64-portable.zip", 3980104),
+  tag: "v1.1.0",
+  url: `${REPO_URL}/releases/tag/v1.1.0`,
+  msi: dl("v1.1.0", "ChromaDeck_1.1.0_x64_en-US.msi", 4292608),
+  setup: dl("v1.1.0", "ChromaDeck_1.1.0_x64-setup.exe", 3272944),
+  portable: dl("v1.1.0", "ChromaDeck_1.1.0_x64-portable.zip", 3988914),
   // Releases since v0.9.2 do not ship a bare chromadeck.exe.
   exe: null,
 };

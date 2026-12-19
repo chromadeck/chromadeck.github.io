@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "notes": "ChromaDeck v1.0.1 — tactile UX motion, forgiving inputs, anti-slop console polish, AMD ADLX / Intel IGCL / NVAPI per-GPU backends, opt-in DDC/CI backlight, and Win11 HDR/ACM resilience.",
-  "pub_date": "2026-11-30T18:22:58Z",
-  "url": "https://github.com/miiidev/ChromaDeck/releases/download/v1.0.1/ChromaDeck_1.0.1_x64_en-US.msi",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXQwNmFzU0NmZ0ZwRWhwQUNUQ1lyaUtMNVVNK0NnMFpaYTE4TVcrcy9nQVY5c0pjZmtTa096ZTZYemxyRWo5SUsyQnpYeHNDNSswUkIxUWd4L1JwN2xtWjlCa0Q0YWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYyOTYyCWZpbGU6Q2hyb21hRGVja18xLjAuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjEKTE5RVG5jUzZLNU1ZK2RidlE3MGxZS0lWZlhnaUM2Q0xzVkVxRDRBYTlobXhyTjJoYm9MSGc2aXdhUEg4RG5Cd0gxVlpTb1BScDZoS1lMUlhXcGthQVE9PQo="
+  "version": "1.1.0",
+  "notes": "ChromaDeck v1.1.0 — reshaped Lock model, Optical Specimen preset cards, 2-tab Preset Studio with Live Preview ON by default, unified Automation Hub, and 1-click single-monitor apply.",
+  "pub_date": "2026-12-19T03:50:36Z",
+  "url": "https://github.com/miiidev/ChromaDeck/releases/download/v1.1.0/ChromaDeck_1.1.0_x64_en-US.msi",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQXQwNmFzU0NmZ0ptc1hybGlzanpCUW9tczJsSG9hZ1FMZmZqWVBEcFVvN09LMzB3S3BtcHNZTDhodnlCK21hcGFscVJhRm5DNkxkS3JKdXo1enpYWVUwaDJKek02cGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjUyMjE4CWZpbGU6Q2hyb21hRGVja18xLjEuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4xLjAKOFhhb01PQjZOZXJVNHFVbGhHODVhY0twOHVRTGZRQ28vOC9ob3l2bjhnOUJSeTF6OTBLYzJoQnRYemZDWDdxMFg3S1VGUmRpN3RUdERURVloTW9zQ1E9PQo="
 }

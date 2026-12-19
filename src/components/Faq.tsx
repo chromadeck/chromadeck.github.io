@@ -18,7 +18,7 @@ export function Faq() {
             Common questions.
           </h2>
           <p className="t-body mt-5 max-w-[40ch] text-muted">
-            How ChromaDeck handles multi-GPU setups, HDR, pinned presets, and hardware backlight.
+            How ChromaDeck handles multi-GPU setups, HDR, locked monitors, and hardware backlight.
           </p>
         </div>
 

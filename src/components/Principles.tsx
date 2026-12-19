@@ -16,12 +16,12 @@ const PRINCIPLES = [
     body: "ChromaDeck drives NVIDIA (NVAPI), AMD (ADLX), and Intel (IGCL) directly per physical display, with Windows GDI as fallback.",
   },
   {
-    title: "Pinned means pinned",
-    body: "Windows and other apps can overwrite the colour ramp. ChromaDeck re-applies a pinned preset automatically and pauses cleanly while HDR is active.",
+    title: "Locked means locked",
+    body: "Windows and other apps can overwrite the colour ramp. ChromaDeck keeps presets enforced automatically, lets you lock a monitor to pause automation, and pauses cleanly while HDR is active.",
   },
   {
     title: "Defaults stay reachable",
-    body: "Reset restores driver curves and session DDC/CI backlight to defaults. Probe reads back the live hardware state right now.",
+    body: "Reset restores driver curves and session DDC/CI backlight to defaults. Monitor Details reads back live hardware state or clears ICC profiles.",
   },
   {
     title: "Runs from the tray",
