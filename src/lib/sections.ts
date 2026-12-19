@@ -5,7 +5,6 @@ import { useEffect, useState } from "react";
 export const SECTIONS = [
   { id: "screens", label: "Screens" },
   { id: "how-it-works", label: "How it works" },
-  { id: "video", label: "Walkthrough" },
   { id: "principles", label: "Principles" },
   { id: "download", label: "Download" },
 ] as const;

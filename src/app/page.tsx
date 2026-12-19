@@ -4,7 +4,6 @@ import { Nav } from "../components/Nav";
 import { Hero } from "../components/Hero";
 import { Screens } from "../components/Screens";
 import { HowItWorks } from "../components/HowItWorks";
-import { Video } from "../components/Video";
 import { Principles } from "../components/Principles";
 import { Faq } from "../components/Faq";
 import { Download } from "../components/Download";
@@ -20,7 +19,6 @@ export default function Page() {
           <Hero />
           <Screens />
           <HowItWorks />
-          <Video />
           <Principles />
           <Faq />
           <Download />
